@@ -21,7 +21,7 @@ export const personalInfo = {
 
   codechef: "https://www.codechef.com/users/saicharan_290",
 
-  resume: "/resume.pdf",
+  resume: "/resume-v2.pdf",
 
   profileImage: "/profile.png",
 

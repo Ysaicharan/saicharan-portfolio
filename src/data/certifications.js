@@ -28,6 +28,11 @@ export const certifications = [
     issuer: "Oracle",
     link: "https://drive.google.com/file/d/1wLJ_haQNGZu3CUG38WEEtEdmgbmg9RSn/view?usp=drive_link",
   },
+  {
+    title: "Smart Coder Certification",
+    issuer: "Smart Interviews",
+    link: "https://smartinterviews.in/certificate/749e0c54",
+  },
 
   {
     title: "Oracle Cloud Architect Associate",
